@@ -66,6 +66,11 @@ class RocketVCU118Config extends Config(
 )
 // DOC include end: AbstractVCU118 and Rocket
 
+class REFV256D128RocketVCU118Config extends Config(
+  new WithVCU118Tweaks ++
+  new chipyard.REFV256D128RocketConfig
+)
+
 class BoomVCU118Config extends Config(
   new WithFPGAFrequency(50) ++
   new WithVCU118Tweaks ++
